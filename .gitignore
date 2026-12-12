@@ -1,0 +1,17 @@
+.pio/
+build/
+
+.vscode/
+*.code-workspace
+
+sdkconfig.old
+*.bin
+*.elf
+*.map
+
+*.log
+*.tmp
+
+.DS_Store
+Thumbs.db
+.idea/
