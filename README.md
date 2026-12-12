@@ -24,6 +24,7 @@ The current setup uses:
 - A camera module with a rolling shutter
 - An M12 F=12 lens in the shown setup
 
+## Wiring
 ![ESP32 wiring diagram](docs/assets/wiring.png)
 
 ### Pinout
