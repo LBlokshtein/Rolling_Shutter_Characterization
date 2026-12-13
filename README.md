@@ -2,7 +2,9 @@
 
 ESP32 firmware and hardware setup for characterizing rolling-shutter timing and removing the rolling-shutter effect.
 
-![Annotated hardware setup](docs/assets/hardware-setup.png)
+| Hardware setup | Camera, IMU, and LED detail |
+| --- | --- |
+| ![Annotated hardware setup](docs/assets/hardware-setup.png) | ![Annotated camera and IMU, showing that only LED D1 is connected](docs/assets/hardware-details.png) |
 
 ## Operating modes
 
